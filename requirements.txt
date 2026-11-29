@@ -1,0 +1,12 @@
+python-dotenv    # 加载 .env 环境变量文件，管理密钥、配置等敏感信息
+numpy            # 科学计算核心库，提供高性能数组操作、线性代数等功能
+langgraph        # 基于LangChain的工作流框架，用于构建多智能体/状态管理的LLM应用
+grandalf         # 图布局与可视化库，支持图的绘制、路径计算等
+fastapi          # 高性能异步Web框架，用于快速构建API接口（支持自动生成文档）
+minio            # MinIO对象存储的Python客户端，用于操作S3兼容的存储服务
+langchain-openai # LangChain对接OpenAI API的专用模块（含GPT、Embeddings等）
+langchain        # LLM应用开发框架，整合各类大模型、工具、数据源
+langchain-text-splitters # LangChain的文本分割模块，用于切分长文本适配LLM上下文
+pymongo          # MongoDB数据库的Python驱动，用于连接和操作MongoDB
+colorlog         # 彩色日志输出库，让终端日志带颜色区分，提升调试与查看效率
+requests
